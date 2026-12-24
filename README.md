@@ -4,8 +4,7 @@ Suspension is designed for Lego built vehicles to:
 - steering accuracy by reducing slack
 - improve wheel mounting system
 
-[![Watch the video](https://youtube.com/shorts/8uej44afLbU?si=E4nkbuL_sxt5kznv)](https://youtube.com/shorts/8uej44afLbU?si=E4nkbuL_sxt5kznv)
-
+https://github.com/user-attachments/assets/29c72463-1396-47dc-8d86-294cbcc751db
 
 ## About the project
 - Type: Suspension with simple geometry
