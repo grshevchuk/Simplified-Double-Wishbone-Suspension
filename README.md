@@ -4,7 +4,7 @@ Suspension is designed for Lego built vehicles to:
 - steering accuracy by reducing slack
 - improve wheel mounting system
 
-<img width="1800" height="1800" alt="Double Wishbone Suspension" src="https://github.com/user-attachments/assets/a6545169-c4d0-4aae-a9ff-3f2ad085abdb" />
+[![Watch the video](https://youtube.com/shorts/8uej44afLbU?si=E4nkbuL_sxt5kznv)](https://youtube.com/shorts/8uej44afLbU?si=E4nkbuL_sxt5kznv)
 
 
 ## About the project
@@ -17,4 +17,4 @@ Suspension is designed for Lego built vehicles to:
 - cad/ original files
 - exports/ STEP, STL exported files
 
-
+<img width="1800" height="1800" alt="Double Wishbone Suspension" src="https://github.com/user-attachments/assets/a6545169-c4d0-4aae-a9ff-3f2ad085abdb" />
